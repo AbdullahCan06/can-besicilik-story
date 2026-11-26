@@ -1,0 +1,29 @@
+{
+ "slaytlar": [
+  [
+   "video103.mp4",
+   "Yetişen alıyor",
+   "Adaklıklar tükeniyor"
+  ],
+  [
+   "video104.mp4",
+   "Son günler",
+   "Fiyatlar artmadan gelin"
+  ],
+  [
+   "video001.mp4",
+   "Can Besicilik",
+   "Hayvanınızı kendiniz seçin"
+  ]
+ ],
+ "kapanis": [
+  "foto07.jpg",
+  "Yetişen alıyor",
+  "Kaçırmayın",
+  "Adaklıklar tükenmeden yerinizi ayırtın."
+ ],
+ "tema": "zeytin",
+ "sablon": "cerceve",
+ "v": 881,
+ "video": true
+}

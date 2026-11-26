@@ -1,0 +1,29 @@
+{
+ "slaytlar": [
+  [
+   "video069.mp4",
+   "Fiyat",
+   "5.000 TL'den başlıyor"
+  ],
+  [
+   "video070.mp4",
+   "Her şey pahalanıyor",
+   "Bu fiyat kalmaz"
+  ],
+  [
+   "video071.mp4",
+   "Hemen gelin",
+   "Yerinizi ayırtın"
+  ]
+ ],
+ "kapanis": [
+  "foto088.jpg",
+  "Son günler",
+  "Fiyatlar artmadan alın",
+  "5.000 TL'den başlayan fiyatlarla."
+ ],
+ "tema": "zeytin",
+ "sablon": "cerceve",
+ "v": 851,
+ "video": true
+}

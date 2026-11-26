@@ -90,9 +90,19 @@ def main():
         if not bgun:
             continue
         hedef = next((k for k, (i, gun, s) in enumerate(slots) if k in reel_idx and gun == bgun), None)
+        yedek = reel_idx[hedef][1] if hedef is not None else bi
+        adaylar = None
+        if yedek == bi:
+            # Güne bağlı Reels'e denk gelen hedefin kendi sırası da aynıysa, güne bağlı olmayan bir sıra seç
+            adaylar = [j for j in ((bi + d) % len(reels_pool) for d in range(1, len(reels_pool) + 1))
+                       if not reels_pool[j].get('gun')]
         for k in reel_idx:
             if k != hedef and reel_idx[k][1] == bi:
-                reel_idx[k] = (reel_idx[k][0], reel_idx[hedef][1] if hedef is not None else (bi + 1) % len(reels_pool))
+                if adaylar:
+                    # aynı gün başka Reels'te kullanılmayan bir sıra seç
+                    ayni_gun = {v[1] for kk, v in reel_idx.items() if slots[kk][0] == slots[k][0] and kk != k}
+                    yedek = next((j for j in adaylar if j not in ayni_gun), adaylar[0])
+                reel_idx[k] = (reel_idx[k][0], yedek)
         if hedef is not None:
             reel_idx[hedef] = (reel_idx[hedef][0], bi)
 

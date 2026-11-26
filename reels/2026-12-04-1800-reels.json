@@ -1,0 +1,29 @@
+{
+ "slaytlar": [
+  [
+   "video034.mp4",
+   "Fiyat",
+   "5.000 TL'den başlıyor"
+  ],
+  [
+   "video035.mp4",
+   "Her şey pahalanıyor",
+   "Bu fiyat kalmaz"
+  ],
+  [
+   "video036.mp4",
+   "Hemen gelin",
+   "Yerinizi ayırtın"
+  ]
+ ],
+ "kapanis": [
+  "foto047.jpg",
+  "Son günler",
+  "Fiyatlar artmadan alın",
+  "5.000 TL'den başlayan fiyatlarla."
+ ],
+ "tema": "kahve",
+ "sablon": "kart",
+ "v": 909,
+ "video": true
+}

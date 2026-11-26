@@ -1,0 +1,29 @@
+{
+ "slaytlar": [
+  [
+   "video022.mp4",
+   "Can Besicilik",
+   "Hayvanlarımızı görün"
+  ],
+  [
+   "video023.mp4",
+   "Bakımlı ve sağlıklı",
+   "Her gün özenle"
+  ],
+  [
+   "video024.mp4",
+   "Gelin, seçin",
+   "Yerimize bekleriz"
+  ]
+ ],
+ "kapanis": [
+  "foto23.jpg",
+  "Yerimize bekleriz",
+  "Gelin, görün, seçin",
+  "Adaklığınızı yerinde seçme imkânı."
+ ],
+ "tema": "yesil",
+ "sablon": "rozet",
+ "v": 900,
+ "video": true
+}
