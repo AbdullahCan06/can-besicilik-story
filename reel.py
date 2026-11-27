@@ -208,16 +208,46 @@ def _etiket(path, sablon=None):
         hareket.videoya_ekle(path, y=sablonlar.ETIKET_Y.get(sablon or 'sade'))
 
 
+def _sure(path):
+    return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration',
+                                          '-of', 'csv=p=0', path]).decode().strip())
+
+
+def seslendirme():
+    """ayarlar.json "seslendirme" açıksa ve dosya varsa ayarları döndürür, yoksa None."""
+    s = story.CFG.get('seslendirme') or {}
+    if not s.get('aktif'):
+        return None
+    f = os.path.join(ROOT, s.get('dosya', ''))
+    return dict(s, yol=f) if os.path.isfile(f) else None
+
+
 def add_music(path):
-    """Videoya telifsiz müzik gömer (Facebook için; Instagram'da kütüphane müziği kullanılır, video sesi 0)."""
+    """Videoya telifsiz fon müziği (ve ayarlıysa seslendirme) gömer.
+    Seslendirme varsa video, kapanış kartı uzatılarak seslendirme bitene kadar sürer; müzik kısılır."""
     import muzik
-    dur = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration',
-                                         '-of', 'csv=p=0', path]).decode().strip())
+    dur = _sure(path)
+    ses = seslendirme()
+    bas = 0.0
+    if ses:
+        bas = float(ses.get('baslangic', 0.3))
+        dur = max(dur, bas + _sure(ses['yol']) + float(ses.get('son_bosluk', 0.7)))
     wav = path[:-4] + '_muzik.wav'
     tmp = path[:-4] + '_tmp.mp4'
     muzik.make(wav, dur, varyant=os.path.basename(path))
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', path, '-i', wav, '-map', '0:v', '-map', '1:a',
-                    '-vf', VF_NORM] + ENC_NORM + ['-shortest', tmp], check=True)
+    if ses:
+        mv = float(ses.get('muzik_seviyesi', 0.25))
+        ms = int(bas * 1000)
+        fc = (f'[0:v]tpad=stop_mode=clone:stop_duration={dur:.2f},trim=duration={dur:.2f},{VF_NORM}[v];'
+              f'[1:a]volume={mv}[m];[2:a]aresample=48000,aformat=channel_layouts=stereo,'
+              f'adelay={ms}|{ms},volume=1.0[s];'
+              f'[m][s]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]')
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', path, '-i', wav, '-i', ses['yol'],
+                        '-filter_complex', fc, '-map', '[v]', '-map', '[a]'] + ENC_NORM +
+                       ['-t', f'{dur:.2f}', tmp], check=True)
+    else:
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', path, '-i', wav, '-map', '0:v', '-map', '1:a',
+                        '-vf', VF_NORM] + ENC_NORM + ['-shortest', tmp], check=True)
     os.replace(tmp, path)
     os.remove(wav)
 
