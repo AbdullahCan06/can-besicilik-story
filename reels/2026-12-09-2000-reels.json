@@ -1,0 +1,29 @@
+{
+ "slaytlar": [
+  [
+   "video050.mp4",
+   "Can Besicilik",
+   "Hayvanlarımızı görün"
+  ],
+  [
+   "video051.mp4",
+   "Bakımlı ve sağlıklı",
+   "Her gün özenle"
+  ],
+  [
+   "video052.mp4",
+   "Gelin, seçin",
+   "Yerimize bekleriz"
+  ]
+ ],
+ "kapanis": [
+  "foto03.jpg",
+  "Yerimize bekleriz",
+  "Gelin, görün, seçin",
+  "Adaklığınızı yerinde seçme imkânı."
+ ],
+ "tema": "kahve",
+ "sablon": "ust",
+ "v": 1101,
+ "video": true
+}

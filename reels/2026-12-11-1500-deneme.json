@@ -1,0 +1,29 @@
+{
+ "slaytlar": [
+  [
+   "video071.mp4",
+   "",
+   "Hayvanınızı kendiniz seçin"
+  ],
+  [
+   "video072.mp4",
+   "",
+   "Veteriner kontrollü hayvanlar"
+  ],
+  [
+   "video073.mp4",
+   "",
+   "Kredi kartı geçerli, komisyonsuz"
+  ]
+ ],
+ "kapanis": [
+  "foto073.jpg",
+  "",
+  "Yerinizi ayırtın",
+  ""
+ ],
+ "tema": "bordo",
+ "sablon": "kart",
+ "v": 1117,
+ "video": true
+}

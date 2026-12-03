@@ -1,0 +1,29 @@
+{
+ "slaytlar": [
+  [
+   "video045.mp4",
+   "Adak kurbanı",
+   "Adağınızı ertelemeyin"
+  ],
+  [
+   "video046.mp4",
+   "Can Besicilik",
+   "Kesip teslim ediyoruz"
+  ],
+  [
+   "video047.mp4",
+   "İsterseniz",
+   "İhtiyaç sahiplerine ulaştırırız"
+  ]
+ ],
+ "kapanis": [
+  "foto19.jpg",
+  "Adak kurbanı",
+  "Adağınız yerini bulsun",
+  "Gün ve saati siz belirleyin, gerisini bize bırakın."
+ ],
+ "tema": "zeytin",
+ "sablon": "kart",
+ "v": 1097,
+ "video": true
+}

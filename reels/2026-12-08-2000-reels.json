@@ -1,0 +1,29 @@
+{
+ "slaytlar": [
+  [
+   "video040.mp4",
+   "Toplu alım",
+   "Birden fazla alımda indirim"
+  ],
+  [
+   "video041.mp4",
+   "Aile ve dernekler",
+   "Size özel fiyat"
+  ],
+  [
+   "video042.mp4",
+   "Hemen arayın",
+   "Teklif alın"
+  ]
+ ],
+ "kapanis": [
+  "foto103.jpg",
+  "Özel indirim",
+  "Toplu alıma özel fiyat",
+  "Birden fazla adak için bizi arayın."
+ ],
+ "tema": "yesil",
+ "sablon": "kart",
+ "v": 1092,
+ "video": true
+}
