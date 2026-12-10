@@ -1,0 +1,29 @@
+{
+ "slaytlar": [
+  [
+   "video050.mp4",
+   "Yetişen alıyor",
+   "Adaklıklar tükeniyor"
+  ],
+  [
+   "video051.mp4",
+   "Son günler",
+   "Fiyatlar artmadan gelin"
+  ],
+  [
+   "video052.mp4",
+   "Can Besicilik",
+   "Hayvanınızı kendiniz seçin"
+  ]
+ ],
+ "kapanis": [
+  "foto067.jpg",
+  "Yetişen alıyor",
+  "Kaçırmayın",
+  "Adaklıklar tükenmeden yerinizi ayırtın."
+ ],
+ "tema": "kahve",
+ "sablon": "kart",
+ "v": 1275,
+ "video": true
+}

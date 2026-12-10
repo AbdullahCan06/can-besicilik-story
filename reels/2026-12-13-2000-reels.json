@@ -1,0 +1,29 @@
+{
+ "slaytlar": [
+  [
+   "video062.mp4",
+   "Ankara içi",
+   "Eve kadar teslim"
+  ],
+  [
+   "video063.mp4",
+   "Kesim ücretsiz",
+   "Kesim bizden"
+  ],
+  [
+   "video064.mp4",
+   "Kredi kartı",
+   "Kartla ödeme"
+  ]
+ ],
+ "kapanis": [
+  "foto093.jpg",
+  "Kolay hizmet",
+  "Siz sadece arayın",
+  "Kesim ve teslimat bizden."
+ ],
+ "tema": "bordo",
+ "sablon": "kart",
+ "v": 1285,
+ "video": true
+}

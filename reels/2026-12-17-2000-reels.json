@@ -1,0 +1,29 @@
+{
+ "slaytlar": [
+  [
+   "video104.mp4",
+   "Özel indirim",
+   "Birden fazla alımda özel fiyat"
+  ],
+  [
+   "video001.mp4",
+   "Adak • Şükür • Akika",
+   "5.000 TL'den başlayan fiyatlar"
+  ],
+  [
+   "video002.mp4",
+   "Hemen arayın",
+   "Yerimize bekleriz"
+  ]
+ ],
+ "kapanis": [
+  "foto090.jpg",
+  "Özel indirim",
+  "Birden fazla alımda indirim",
+  "Toplu adak ve şükür kurbanları için bizi arayın."
+ ],
+ "tema": "lacivert",
+ "sablon": "cerceve",
+ "v": 1322,
+ "video": true
+}

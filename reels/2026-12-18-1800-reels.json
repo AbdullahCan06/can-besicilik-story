@@ -1,0 +1,29 @@
+{
+ "slaytlar": [
+  [
+   "video012.mp4",
+   "Şükür kurbanı",
+   "Sevinçli günlerinizde"
+  ],
+  [
+   "video013.mp4",
+   "Can Besicilik",
+   "Şükrünüzü paylaşın"
+  ],
+  [
+   "video014.mp4",
+   "Uygun fiyat",
+   "5.000 TL'den başlayan fiyatlar"
+  ]
+ ],
+ "kapanis": [
+  "foto19.jpg",
+  "Şükür kurbanı",
+  "Şükrünüzü paylaşın",
+  "Şükür kurbanınızı sizin için kesip teslim ediyoruz."
+ ],
+ "tema": "zeytin",
+ "sablon": "rozet",
+ "v": 1331,
+ "video": true
+}

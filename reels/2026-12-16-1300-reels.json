@@ -1,0 +1,29 @@
+{
+ "slaytlar": [
+  [
+   "video086.mp4",
+   "Fiyat",
+   "5.000 TL'den başlıyor"
+  ],
+  [
+   "video087.mp4",
+   "Her şey pahalanıyor",
+   "Bu fiyat kalmaz"
+  ],
+  [
+   "video088.mp4",
+   "Hemen gelin",
+   "Yerinizi ayırtın"
+  ]
+ ],
+ "kapanis": [
+  "foto053.jpg",
+  "Son günler",
+  "Fiyatlar artmadan alın",
+  "5.000 TL'den başlayan fiyatlarla."
+ ],
+ "tema": "yesil",
+ "sablon": "sade",
+ "v": 1308,
+ "video": true
+}
