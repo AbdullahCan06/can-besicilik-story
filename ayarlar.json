@@ -4,7 +4,7 @@
   "fiyat_ek": "'den başlayan fiyatlarla",
   "etiketler": [
     "Kredi kartı geçerli, komisyonsuz",
-    "Kesim ücretsiz",
+    "Kesim ve paketleme ücretsiz",
     "Ankara içi ücretsiz teslimat"
   ],
   "whatsapp": "0533 778 83 03",
@@ -1091,12 +1091,16 @@
   },
   "sablon": "sade",
   "story_sablonu": "logo",
-  "logo_story_haric": ["foto052.jpg", "foto016.jpg", "foto061.jpg"],
+  "logo_story_haric": [
+    "foto052.jpg",
+    "foto016.jpg",
+    "foto061.jpg"
+  ],
   "hareketli_etiketler": {
     "aktif": true,
     "metinler": [
       "KREDİ KARTI GEÇERLİ • KOMİSYONSUZ",
-      "KESİM ÜCRETSİZ",
+      "KESİM VE PAKETLEME ÜCRETSİZ",
       "ANKARA İÇİ ÜCRETSİZ TESLİMAT"
     ],
     "fotograf_story_video": false
