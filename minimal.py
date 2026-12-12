@@ -12,7 +12,7 @@ import story
 W, H = 1080, 1920
 SR = 44100
 SPEED = 120            # kayan bant hızı (px/sn)
-TICK_Y = 1790          # kayan bant yüksekliği
+TICK_Y = 930           # kayan bant: ekranın ortası (alt kısım arayüzle kapanıyor)
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
 
@@ -44,14 +44,21 @@ def static_overlay(headline):
     d.text((210, 170), 'fiyatlarla', font=story.font('Poppins-Bold.ttf', 46), fill=story.GOLD + (255,))
     d.text((210, 236), 'Kesim ve paketleme ücretsiz', font=story.font('Poppins-Medium.ttf', 32),
            fill=story.CREAM + (255,))
-    # alt başlık
+    # alt başlık: ekran genişliğine sığacak şekilde küçülür (en çok 2 satır)
     M = 70
-    fh = story.font('Poppins-Bold.ttf', 74)
-    hl = story.wrap(d, headline, fh, W - 2 * M)
-    y = 1600 - (len(hl) - 1) * 84
+    size = 60
+    while True:
+        fh = story.font('Poppins-Bold.ttf', size)
+        hl = story.wrap(d, headline, fh, W - 2 * M)
+        fits = all(d.textlength(l, font=fh) <= W - 2 * M for l in hl)
+        if (len(hl) <= 2 and fits) or size <= 40:
+            break
+        size -= 2
+    lh = int(size * 1.14)
+    y = 1600 - (len(hl) - 1) * lh
     for line in hl:
         d.text((M, y), line, font=fh, fill=story.CREAM + (255,))
-        y += 84
+        y += lh
     return ov
 
 
@@ -62,7 +69,7 @@ def ticker_png(path):
     tmp = Image.new('RGBA', (10, 10))
     tw = int(ImageDraw.Draw(tmp).textlength(unit_text, font=f)) + 4
     reps = (W + tw) // tw + 2
-    strip = Image.new('RGBA', (tw * reps, 90), (0, 0, 0, 0))
+    strip = Image.new('RGBA', (tw * reps, 90), (0, 0, 0, 150))
     d = ImageDraw.Draw(strip)
     for i in range(reps):
         d.text((i * tw, 18), unit_text, font=f, fill=story.CREAM + (255,))
