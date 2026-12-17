@@ -1,0 +1,29 @@
+{
+ "slaytlar": [
+  [
+   "video033.mp4",
+   "Toplu alım",
+   "Birden fazla alımda indirim"
+  ],
+  [
+   "video034.mp4",
+   "Aile ve dernekler",
+   "Size özel fiyat"
+  ],
+  [
+   "video035.mp4",
+   "Hemen arayın",
+   "Teklif alın"
+  ]
+ ],
+ "kapanis": [
+  "foto060.jpg",
+  "Özel indirim",
+  "Toplu alıma özel fiyat",
+  "Birden fazla adak için bizi arayın."
+ ],
+ "tema": "lacivert",
+ "sablon": "rozet",
+ "v": 1544,
+ "video": true
+}

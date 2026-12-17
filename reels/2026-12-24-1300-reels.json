@@ -1,0 +1,29 @@
+{
+ "slaytlar": [
+  [
+   "video010.mp4",
+   "İhtiyaç sahiplerine",
+   "Adağınız yerini bulsun"
+  ],
+  [
+   "video011.mp4",
+   "Paylaştıkça bereket",
+   "Sizin adınıza ulaştırıyoruz"
+  ],
+  [
+   "video012.mp4",
+   "Can Besicilik",
+   "Niyetiniz bize emanet"
+  ]
+ ],
+ "kapanis": [
+  "foto12.jpg",
+  "İhtiyaç sahiplerine",
+  "Adağınız yerini bulsun",
+  "Kurbanınızı dilerseniz sizin adınıza ihtiyaç sahiplerine ulaştırıyoruz."
+ ],
+ "tema": "siyah",
+ "sablon": "kart",
+ "v": 1528,
+ "video": true
+}
